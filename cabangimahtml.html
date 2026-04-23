@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMA Jawa Barat - International Mental Arithmetic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        .bg-ima-blue { background-color: #1e3a8a; }
+        .text-ima-blue { color: #1e3a8a; }
+        .bg-ima-red { background-color: #dc2626; }
+        .border-ima-red { border-color: #dc2626; }
+        .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%); }
+        .gallery-item img { transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        .gallery-item:hover img { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md border-b-4 border-ima-red">
+        <div class="container mx-auto px-4 py-2 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="logo ima mendatar.jpeg" alt="Logo IMA" class="h-14">
+                <div>
+                    <span class="block font-extrabold text-ima-blue leading-none text-xl">International Mental Arithmetic</span>
+                    <span class="block text-xs font-bold text-ima-red tracking-widest">JAWA BARAT</span>
+                </div>
+            </div>
+            <div class="hidden lg:flex space-x-6 text-sm font-bold text-gray-700 uppercase">
+                <a href="#home" class="hover:text-ima-red transition">Home</a>
+                <a href="#tentang" class="hover:text-ima-red transition">Tentang</a>
+                <a href="#sistem" class="hover:text-ima-red transition">Sistem</a>
+                <a href="#galeri" class="hover:text-ima-red transition">Galeri</a>
+                <a href="#cabang" class="hover:text-ima-red transition">Cabang</a>
+                <a href="#daftar" class="hover:text-ima-red transition text-ima-red font-black">Daftar</a>
+            </div>
+            <a href="https://wa.me/6282295965868" class="bg-ima-blue text-white px-5 py-2 rounded-full font-bold text-xs hover:bg-blue-900 transition shadow-lg">HUBUNGI PUSAT</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-gradient text-white py-16 md:py-28 relative overflow-hidden">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-12 relative z-10">
+            <div class="md:w-3/5 text-center md:text-left">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight uppercase">Bangun Masa Depan Anak dengan Pendidikan Mental Aritmetika</h1>
+                <p class="text-lg md:text-xl mb-10 opacity-90 leading-relaxed">Metode Pembelajaran IMA berstandar internasional PAMA yang telah diterapkan sejak tahun 1996. Dirancang untuk menyeimbangkan kerja otak kanan dan kiri anak secara optimal.</p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#daftar" class="bg-ima-red px-8 py-4 rounded-2xl font-bold text-lg hover:scale-105 transition shadow-xl uppercase">Ikut Kelas Gratis</a>
+                    <a href="#cabang" class="bg-white text-ima-blue px-8 py-4 rounded-2xl font-bold text-lg hover:bg-gray-100 transition shadow-lg uppercase">Cari Cabang Terdekat</a>
+                </div>
+            </div>
+            <div class="md:w-2/5 flex justify-center">
+                <video src="fotoanak.mp4" class="w-72 md:w-full rounded-[3rem] shadow-2xl border-4 border-white/20 transform hover:-rotate-2 transition duration-500" autoplay muted loop></video>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="py-20 bg-white">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h2 class="text-3xl font-black text-ima-blue mb-6">PT. IMA GLOBAL LINK</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">Lembaga Pendidikan Mental Aritmetika berstandar Internasional <strong>PAMA</strong> (Pan Pacific Abacus and Mental Arithmetic Association). Beroperasi di Indonesia sejak 1996 (Izin Depdikbud No. 1410/101.39/L/96) dengan 150 cabang di 7 Provinsi.</p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-blue-50 p-6 rounded-2xl border-l-4 border-ima-blue">
+                            <h3 class="font-black text-ima-blue mb-2 italic">VISI</h3>
+                            <p class="text-xs text-gray-700">Membentuk generasi cerdas, kreatif, dan percaya diri melalui penguasaan Mental Aritmetika.</p>
+                        </div>
+                        <div class="bg-red-50 p-6 rounded-2xl border-l-4 border-ima-red">
+                            <h3 class="font-black text-ima-red mb-2 italic">TUJUAN</h3>
+                            <p class="text-xs text-gray-700">Membentuk SDM unggul yang bersaing dalam sains & teknologi serta pribadi yang inovatif.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-900 text-white p-10 rounded-[3rem] shadow-2xl">
+                    <h3 class="text-xl font-black mb-6 text-ima-red uppercase">Misi Kami</h3>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start gap-3"><span class="text-ima-red text-xl">✔</span> Metode belajar menyenangkan untuk usia 5-14 tahun.</li>
+                        <li class="flex items-start gap-3"><span class="text-ima-red text-xl">✔</span> Kembangkan intelektual & karakter secara holistik.</li>
+                        <li class="flex items-start gap-3"><span class="text-ima-red text-xl">✔</span> Stimulasi fokus & analisis melalui aritmetika mental.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sistem" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <h2 class="text-3xl font-black text-center text-ima-blue mb-12 uppercase italic">Sistem Pembelajaran & Timeline</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-3xl shadow-sm border-b-4 border-ima-blue">
+                        <h4 class="font-black text-ima-blue mb-2">Metode Belajar</h4>
+                        <p class="text-sm text-gray-600">Menggunakan sempoa dan sempoa bayangan. 2x pertemuan seminggu @90 menit.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl shadow-sm border-b-4 border-ima-red">
+                        <h4 class="font-black text-ima-red mb-2">Kurikulum</h4>
+                        <p class="text-sm text-gray-600">Terdiri dari 10 Grade (± 3-4 bulan per grade) dan dilanjutkan ke Tahap Mahir DAN 1-9.</p>
+                    </div>
+                </div>
+                <div class="bg-ima-blue text-white p-8 rounded-[3rem] shadow-xl">
+                    <h4 class="text-xl font-black mb-6 text-yellow-400 uppercase italic">Timeline Ujian Nasional</h4>
+                    <p class="text-xs opacity-80 mb-6">Dilaksanakan serentak 3x setahun untuk evaluasi kelulusan grade:</p>
+                    <div class="space-y-4 border-l-2 border-white/20 pl-6">
+                        <div><strong class="text-ima-red uppercase">April:</strong> <span class="text-sm block">Ujian Nasional Tahap 1</span></div>
+                        <div><strong class="text-ima-red uppercase">Agustus:</strong> <span class="text-sm block">Ujian Nasional Tahap 2</span></div>
+                        <div><strong class="text-ima-red uppercase">Desember:</strong> <span class="text-sm block">Ujian Nasional Tahap 3</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <h2 class="text-3xl font-black text-center text-ima-blue mb-12 italic uppercase">Manfaat Nyata Untuk Anak Anda</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="p-8 bg-gray-50 rounded-3xl border-2 border-transparent hover:border-ima-blue transition">
+                    <h3 class="text-ima-blue font-black mb-4 uppercase">Manfaat Jangka Pendek</h3>
+                    <ul class="text-sm space-y-2 text-gray-600 list-disc ml-5">
+                        <li>Menghitung cepat di luar kepala.</li>
+                        <li>Mengurangi rasa takut terhadap angka rumit.</li>
+                        <li>Meningkatkan kecepatan dan akurasi berhitung.</li>
+                    </ul>
+                </div>
+                <div class="p-8 bg-gray-50 rounded-3xl border-2 border-transparent hover:border-ima-red transition">
+                    <h3 class="text-ima-red font-black mb-4 uppercase">Manfaat Jangka Panjang</h3>
+                    <ul class="text-sm space-y-2 text-gray-600 list-disc ml-5">
+                        <li>Melatih konsentrasi, ketelitian, dan kesabaran.</li>
+                        <li>Stimulasi perkembangan otak kanan dan kiri.</li>
+                        <li>Meningkatkan daya ingat dan kreativitas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-ima-blue uppercase">Galeri Kegiatan</h2>
+                <div class="w-16 h-1 bg-ima-red mx-auto mt-4"></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="gallery-item relative overflow-hidden rounded-3xl h-64 shadow-xl">
+                    <img src="regina.jpeg" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-3xl h-64 shadow-xl">
+                    <img src="ronny.jpeg" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-3xl h-64 shadow-xl">
+                    <img src="imapiade26.jpeg" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-3xl h-64 shadow-xl">
+                    <img src="imariatsm.jpeg" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-3xl h-64 shadow-xl">
+                    <img src="promo suju.jpeg" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-3xl h-64 shadow-xl bg-ima-blue flex items-center justify-center p-6 border-4 border-ima-red/30">
+                    <p src="text-white font-black text-center text-sm italic"><Mencetak Generasi Cerdas & Berbakat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="biaya" class="py-20 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-ima-blue uppercase">Investasi Pendidikan</h2>
+                <div class="w-20 h-1.5 bg-ima-red mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-8 rounded-[2.5rem] border-2 border-gray-100 shadow-lg text-center">
+                    <h4 class="font-black text-xs uppercase mb-4 text-gray-400">Pendaftaran</h4>
+                    <p class="text-3xl font-black text-ima-red mb-4">Rp 300.000</p>
+                    <p class="text-[10px] text-gray-500 font-bold leading-relaxed">Mendapat: Sempoa, Tas, Kaos, Buku Latihan, & Stiker</p>
+                </div>
+                <div class="bg-ima-blue p-8 rounded-[2.5rem] shadow-xl text-center text-white relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-ima-red px-4 py-1 text-[8px] font-black italic">POPULER</div>
+                    <h4 class="font-black text-xs uppercase mb-4 opacity-70">SPP Bulanan</h4>
+                    <p class="text-3xl font-black mb-4 text-yellow-400">± Rp 400.000</p>
+                    <p class="text-[10px] opacity-80 leading-relaxed font-bold uppercase italic">Dibayar paling lambat tgl 10 tiap bulan</p>
+                </div>
+                <div class="bg-white p-8 rounded-[2.5rem] border-2 border-gray-100 shadow-lg text-center">
+                    <h4 class="font-black text-xs uppercase mb-4 text-gray-400">Buku Belajar</h4>
+                    <p class="text-xl font-black text-ima-blue mb-4">Rp 35rb - 55rb</p>
+                    <p class="text-[10px] text-gray-500 font-bold leading-relaxed">Berbeda harga tiap buku tergantung Grade anak</p>
+                </div>
+            </div>
+            <div class="mt-8 p-4 bg-red-100 border-l-4 border-ima-red text-ima-red text-[11px] font-black uppercase text-center italic tracking-wider">
+                Catatan: Biaya SPP berbeda di setiap cabang. Hubungi admin cabang untuk informasi lengkap mengenai cabang terdekat Anda.
+            </div>
+        </div>
+    </section>
+
+    <section id="cabang" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-ima-blue uppercase italic">Daftar 45 Cabang Jawa Barat</h2>
+                <div class="mt-8 max-w-xl mx-auto">
+                    <input type="text" id="branchSearch" placeholder="Cari nama kota atau cabang..." class="w-full p-5 rounded-2xl shadow-xl border-2 border-ima-blue outline-none focus:border-ima-red transition text-lg">
+                </div>
+            </div>
+            <div id="branchDisplay" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+    </section>
+
+    <section id="daftar" class="py-20 bg-white">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <div class="bg-gray-50 p-8 md:p-12 rounded-[3rem] shadow-2xl border-b-8 border-ima-blue">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-black text-ima-blue uppercase tracking-tight italic">Formulir Kontak</h2>
+                    <p class="text-gray-500 font-medium">Lengkapi data untuk informasi pendaftaran</p>
+                </div>
+                <form id="contactForm" class="space-y-5">
+                    <div>
+                        <label class="block text-xs font-black text-ima-blue mb-2 uppercase tracking-widest">Nama Orang Tua</label>
+                        <input type="text" id="namaOrtu" required class="w-full p-4 bg-white border-2 border-gray-100 rounded-2xl focus:border-ima-red outline-none transition" placeholder="Contoh: Bapak Ahmad">
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-black text-ima-blue mb-2 uppercase tracking-widest">Asal Sekolah</label>
+                            <input type="text" id="asalSekolah" required class="w-full p-4 bg-white border-2 border-gray-100 rounded-2xl focus:border-ima-red outline-none transition" placeholder="Nama Sekolah Anak">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-black text-ima-blue mb-2 uppercase tracking-widest">Domisili</label>
+                            <input type="text" id="domisili" required class="w-full p-4 bg-white border-2 border-gray-100 rounded-2xl focus:border-ima-red outline-none transition" placeholder="Kota / Kec">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-black text-ima-blue mb-2 uppercase tracking-widest">Pesan</label>
+                        <textarea id="pesan" rows="4" required class="w-full p-4 bg-white border-2 border-gray-100 rounded-2xl focus:border-ima-red outline-none transition" placeholder="Tanyakan hal yang ingin Anda ketahui..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-ima-red hover:bg-red-700 text-white font-black py-5 rounded-2xl shadow-xl hover:scale-[1.02] transition-all duration-300 uppercase tracking-widest text-lg">
+                        Kirim Ke WhatsApp Pusat Jawa Barat
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-12">
+            <div>
+                <img src="logo_ima_segitiga-removebg-preview.png" class="h-20 mb-6 p-2">
+                <p class="text-gray-400 italic font-medium">"Mencetak Generasi Cerdas dengan Kejujuran dan Ketekunan."</p>
+                <div class="mt-6">
+                    <h4 class="font-bold text-ima-red uppercase mb-4 text-xs tracking-widest">Kantor Pusat</h4>
+                    <p class="text-xs opacity-70 leading-loose">MEGA KEBON JERUK, MAISONETTE NO. 23<br>JL. JOGLO RAYA, JAKARTA, 11640</p>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold text-ima-red uppercase">Kantor Perwakilan Jabar</h4>
+                <p class="text-sm">📍 Jl. Guntur No. 5, Malabar, Lengkong, Kota Bandung</p>
+                <p class="text-sm">☎️ 0822 9596 5868</p>
+                <p class="text-sm">📧 marketingimajabar@gmail.com</p>
+                <div class="pt-4">
+                    <h4 class="font-bold text-ima-red uppercase mb-4 text-xs tracking-widest">Jadwal Aktif</h4>
+                    <p class="text-xs opacity-70">Senin - Sabtu: 09.00 - 17.00 WIB</p>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-bold text-ima-red uppercase">Klik Media Sosial</h4>
+                <a href="https://www.instagram.com/imajabar_official/" target="_blank" class="block text-sm hover:text-ima-red transition">📸 @imajabar_official</a>
+                <a href="https://www.tiktok.com/@imaindonesiaofficial" target="_blank" class="block text-sm hover:text-ima-red transition">🎥 IMA Indonesia Official</a>
+                <div class="pt-4 bg-white/5 p-4 rounded-xl border border-white/10">
+                    <p class="text-[10px] font-black text-ima-red uppercase tracking-widest mb-2">Legalitas</p>
+                    <p class="text-[9px] opacity-60 leading-relaxed uppercase font-bold">Berstandar International PAMA - Izin Depdikbud No. 1410/101.39/L/96</p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-10 text-gray-600 text-[10px] font-black uppercase tracking-[0.4em]">&copy; 2026 IMA - INTERNATIONAL MENTAL ARITHMETIC | PT. IMA GLOBAL LINK</p>
+    </footer>
+
+    <script>
+        // DATA CABANG ASLI
+        const cabangData = [
+            {n: "IMA BANGBARUNG BOGOR", a: "Jl. Pandu Raya Ruko Bangbarung Grande Kavling 27 No. 1A", t: "08111379189"},
+            {n: "IMA BATUNUNGGAL", a: "Jl. Batununggal Mulia Raya No.61", t: "081802109530"},
+            {n: "IMA BOGOR NIRWANA RESIDENCE", a: "Ruko Orchard Walk D6 Bogor Nirwana Residence", t: "081211303123"},
+            {n: "IMA BUKIT CIMANGGU CITY BOGOR", a: "Ruko Bukit Cimanggu City Blok B1/12A", t: "082114163839"},
+            {n: "IMA CIAMIS", a: "Jl. Jendral Sudirman No. 242, Sindangrasa", t: "083827801818"},
+            {n: "IMA CIANJUR", a: "Jl. Pangeran Hidayatullah No. 47A", t: "085624186418"},
+            {n: "IMA CIBEUNYING", a: "Jl. Cibeunying Kolot No. 110 Cigadung Selatan", t: "082258328086"},
+            {n: "IMA CICAHEUM", a: "Jl. AH Nasution No. 928 K Ruko Bumi Mas Kencana", t: "083124112220"},
+            {n: "IMA CICALENGKA", a: "Jl. Dewi Sartika No. 81 Cicalengka Kulon", t: "081546758602"},
+            {n: "IMA CIPAGERAN", a: "Komplek Puri Cipageran Indah I Blok H2 No. 4", t: "08122396418"},
+            {n: "IMA CIPATAT", a: "Jl. Raya Cipatat (Sebrang SDN 1 Cipatat)", t: "081220488950"},
+            {n: "IMA CIRANJANG", a: "Jl. Moch. Ali No. 68 Cibogo", t: "083893743030"},
+            {n: "IMA CIREBON", a: "Jl. Gunung Agung I No. 44, Perumnas Cirebon", t: "081297377786"},
+            {n: "IMA GARUT", a: "Komplek Margamulya, Jl. Bugenvile Blok A2 No. 2", t: "081221946338"},
+            {n: "IMA GRIYA BANDUNG ASRI", a: "Komplek GBA 3 Blok J5 No. 34", t: "082126064526"},
+            {n: "IMA GUNTUR", a: "Jl. Guntur No.5, Malabar, Bandung", t: "082130303625"},
+            {n: "IMA GUNUNG BATU", a: "Jl. Antariksa No. 4, Bandung", t: "082115333449"},
+            {n: "IMA INDRAMAYU", a: "Perumahan Kuning Jl. Tanjungpura No. M16", t: "087717823723"},
+            {n: "IMA JALAN CAGAK", a: "Jl. Jalancagak Gg. Pesantren Riyadhul Jannah", t: "082128187020"},
+            {n: "IMA JATIBARANG", a: "Jl. Letjen Soedirman (Depan SMP NU Jatibarang)", t: "087717823723"},
+            {n: "IMA JONGGOL", a: "Citra Indah City Cluster Bukir Rasamala Blok Z-11 No. 21", t: "081226742291"},
+            {n: "IMA KARAWANG KOTA", a: "Jl. Kertabumi No. 19, Karawang Barat", t: "089508934710"},
+            {n: "IMA KATAPANG", a: "Katapang Square Residence Blok C No. 8", t: "082295141220"},
+            {n: "IMA KOTA BARU PARAHYANGAN", a: "Jl. Banyak Niaga Kaler No. 28", t: "082295141220"},
+            {n: "IMA MAJALENGKA", a: "Jl. Kartini No. 274 (Bimbel Alfatih)", t: "082319595353"},
+            {n: "IMA MARGAHAYU", a: "Jl. Merkuri Tengah No. 37, Bandung", t: "082111277517"},
+            {n: "IMA METLAND CILEUNGSI", a: "Perum Metland Cileungsi, Blok DA 1 Cluster Anggrek", t: "089673617609"},
+            {n: "IMA OTISTA", a: "Jl. Otto Iskandar Dinata No. 406, Bandung", t: "08997088868"},
+            {n: "IMA PAMANUKAN", a: "Jl. Jambu No. 18 (Pacinan) Pamanukan", t: "085331551338"},
+            {n: "IMA PANYILEUKAN", a: "Jl. Raya Panyileukan No. 19, Bandung", t: "085720381431"},
+            {n: "IMA PONDOK UNGU", a: "Pondok Ungu Permai Ruko Kavling Taman Wisata Blok A 15, No. 17-18, Bekasi", t: "085267280533"},
+            {n: "IMA PURWAKARTA", a: "Jl. Terusan Ibrahim Singadilaga No. 45, Purwakarta", t: "087879792265"},
+            {n: "IMA RANCAEKEK", a: "Jl. Nusa Indah DPR No. 27, Rancaekek", t: "085863636450"},
+            {n: "IMA RANCAMANYAR", a: "Komplek Rancamanyar Regency 1 CD 3 No.7", t: "089615898463"},
+            {n: "IMA RENGASDENGKLOK", a: "Perumahan Permata Dengklok Permai Blok A2, No. 15", t: "085714791333"},
+            {n: "IMA SD PRIBADI BANDUNG", a: "Jl. PHH Mustopa No. 41, Bandung", t: "081351338073"},
+            {n: "IMA SINGAPARNA", a: "Jl. Bojongkoneng Kalawagar 01/02 Singasari", t: "082315733027"},
+            {n: "IMA SUBANG", a: "Jl. Otto Iskandar Dinata No. 176 Apotek Ciereng II", t: "085860380746"},
+            {n: "IMA SUKAMANAH", a: "Jl. Sukamanah No. 24, Bandung", t: "081220005707"},
+            {n: "IMA SUMBER", a: "Jl. Bougenville II No. 163 A, Griya Sumber Indah, Cirebon", t: "081808061982"},
+            {n: "IMA SUMBERSARI JUNCTION", a: "Yogya Sumbersari Junction LT. 3A, Bandung", t: "081931236855"},
+            {n: "IMA SUMEDANG", a: "Jl. Pangeran Santri No. 107, Kotakulon, Sumedang", t: "081221946338"},
+            {n: "IMA TAMAN KOPO INDAH", a: "Jl. Cicukang No. 98. Mekar Rahayu", t: "087822768007"},
+            {n: "IMA TANJUNGSARI", a: "Jl. Daya Taruna No. 5 D, Jatisari", t: "082319343359"},
+            {n: "IMA TASIKMALAYA", a: "Gedung Aira Learning Hub, Jl. Cipedes II No. 37", t: "08112051083"},
+            {n: "IMA UJUNGBERUNG", a: "Komplek Ujungberung Indah Blok 14 No. 3", t: "081221946338"}
+        ];
+
+        const display = (list) => {
+            const container = document.getElementById('branchDisplay');
+            container.innerHTML = list.map(c => `
+                <div class="bg-white p-6 rounded-3xl shadow-lg border border-transparent hover:border-ima-red transition group">
+                    <h3 class="font-bold text-lg text-ima-blue mb-2 group-hover:text-ima-red transition">${c.n}</h3>
+                    <p class="text-sm text-gray-500 mb-4 h-10 overflow-hidden">📍 ${c.a}</p>
+                    <a href="https://wa.me/62${c.t.substring(1)}" target="_blank" class="inline-flex items-center text-sm font-black text-green-600 hover:underline">
+                        ☎️ HUBUNGI: ${c.t}
+                    </a>
+                </div>
+            `).join('');
+        };
+
+        document.getElementById('branchSearch').addEventListener('input', (e) => {
+            const val = e.target.value.toLowerCase();
+            const filtered = cabangData.filter(c => c.n.toLowerCase().includes(val) || c.a.toLowerCase().includes(val));
+            display(filtered);
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nama = document.getElementById('namaOrtu').value;
+            const sekolah = document.getElementById('asalSekolah').value;
+            const domisili = document.getElementById('domisili').value;
+            const pesan = document.getElementById('pesan').value;
+            const noPusat = "6282295965868";
+            const text = `Halo IMA Pusat, saya ingin bertanya:\n\n*Nama Orang Tua:* ${nama}\n*Asal Sekolah:* ${sekolah}\n*Domisili:* ${domisili}\n*Pesan:* ${pesan}`;
+            window.open(`https://wa.me/${noPusat}?text=${encodeURIComponent(text)}`, '_blank');
+        });
+
+        display(cabangData);
+    </script>
+</body>
+</html>
